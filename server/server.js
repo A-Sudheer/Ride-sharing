@@ -15,7 +15,7 @@ const app = express();
 
 // Middleware
 app.use(cors({
-  origin: "*"
+  origin: "https://ride-sharing-tqn6-juzff9bmj-a-sudheers-projects.vercel.app/"
 }));
 app.use(express.json());
 
