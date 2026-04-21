@@ -1,3 +1,4 @@
+import cors from "cors";
 const express = require('express');
 const cors = require('cors');
 const dotenv = require('dotenv');
@@ -13,7 +14,9 @@ connectDB();
 const app = express();
 
 // Middleware
-app.use(cors());
+app.use(cors({
+  origin: "*"
+}));
 app.use(express.json());
 
 // Routes
