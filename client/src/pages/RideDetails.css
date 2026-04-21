@@ -1,0 +1,168 @@
+.ride-detail-page {
+  display: grid;
+  grid-template-columns: 1fr 360px;
+  gap: var(--space-xl);
+  align-items: start;
+}
+
+.ride-detail-main {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-xl);
+}
+
+.ride-detail-main .glass-card:hover,
+.ride-detail-sidebar .glass-card:hover {
+  transform: none;
+  box-shadow: none;
+}
+
+.rd-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: var(--space-md);
+  margin-bottom: var(--space-xl);
+  flex-wrap: wrap;
+}
+
+.rd-route {
+  font-size: var(--font-size-2xl);
+  font-weight: 800;
+}
+
+.rd-arrow { color: var(--text-muted); }
+
+.rd-info-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--space-lg);
+  margin-bottom: var(--space-xl);
+}
+
+.rd-info-item {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--space-md);
+}
+
+.rd-info-icon { font-size: 1.5rem; }
+.rd-info-label { font-size: var(--font-size-xs); color: var(--text-muted); margin-bottom: 2px; }
+.rd-info-value { font-weight: 600; }
+
+.rd-seats { margin-bottom: var(--space-lg); }
+
+.rd-seats-bar {
+  height: 8px;
+  background: var(--bg-secondary);
+  border-radius: 4px;
+  overflow: hidden;
+  margin-bottom: var(--space-sm);
+}
+
+.rd-seats-fill {
+  height: 100%;
+  background: var(--accent-gradient);
+  border-radius: 4px;
+  transition: width var(--transition-slow);
+}
+
+.rd-seats-text {
+  font-size: var(--font-size-sm);
+  color: var(--text-secondary);
+}
+
+.rd-notes {
+  padding: var(--space-md);
+  background: var(--bg-secondary);
+  border-radius: var(--radius-md);
+  font-size: var(--font-size-sm);
+  color: var(--text-secondary);
+}
+
+.rd-bookings h3 { margin-bottom: var(--space-lg); }
+
+.rd-booking-list {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-md);
+}
+
+.rd-booking-item {
+  display: flex;
+  align-items: center;
+  gap: var(--space-md);
+  padding: var(--space-md);
+  background: var(--bg-secondary);
+  border-radius: var(--radius-md);
+}
+
+.rd-booking-item .badge { margin-left: auto; }
+
+.ride-detail-sidebar {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-xl);
+  position: sticky;
+  top: 80px;
+}
+
+.rd-driver-card h3 { margin-bottom: var(--space-lg); }
+
+.rd-driver-info {
+  display: flex;
+  gap: var(--space-md);
+  align-items: center;
+}
+
+.rd-driver-avatar {
+  width: 56px;
+  height: 56px;
+  border-radius: var(--radius-full);
+  background: var(--accent-gradient);
+  color: var(--text-on-accent);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 800;
+  font-size: var(--font-size-xl);
+  flex-shrink: 0;
+}
+
+.rd-driver-name { font-weight: 700; font-size: var(--font-size-lg); }
+.rd-driver-contact { font-size: var(--font-size-sm); color: var(--text-secondary); }
+.rd-driver-bio { margin-top: var(--space-md); font-size: var(--font-size-sm); color: var(--text-muted); }
+
+.rd-price-card { text-align: center; }
+.rd-price-label { color: var(--text-secondary); font-size: var(--font-size-sm); margin-bottom: var(--space-xs); }
+
+.rd-price-value {
+  font-size: var(--font-size-4xl);
+  font-weight: 900;
+  background: var(--accent-gradient);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.rd-total {
+  text-align: center;
+  margin: var(--space-md) 0;
+  font-size: var(--font-size-lg);
+  color: var(--text-secondary);
+}
+
+.rd-unavailable {
+  color: var(--danger);
+  font-size: var(--font-size-sm);
+  margin-top: var(--space-md);
+}
+
+@media (max-width: 900px) {
+  .ride-detail-page { grid-template-columns: 1fr; }
+  .ride-detail-sidebar { position: static; }
+}
+
+@media (max-width: 480px) {
+  .rd-info-grid { grid-template-columns: 1fr; }
+}

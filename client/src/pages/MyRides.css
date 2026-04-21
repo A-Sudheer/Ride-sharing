@@ -1,0 +1,46 @@
+.my-rides-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: var(--space-2xl);
+  flex-wrap: wrap;
+  gap: var(--space-md);
+}
+
+.my-rides-list {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-lg);
+}
+
+.my-ride-item:hover {
+  transform: none;
+}
+
+.my-ride-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: var(--space-md);
+}
+
+.my-ride-route {
+  font-size: var(--font-size-lg);
+  font-weight: 700;
+}
+
+.my-ride-details {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-lg);
+  font-size: var(--font-size-sm);
+  color: var(--text-secondary);
+  margin-bottom: var(--space-lg);
+}
+
+.my-ride-actions {
+  display: flex;
+  gap: var(--space-sm);
+  padding-top: var(--space-md);
+  border-top: 1px solid var(--border-glass);
+}
